@@ -1,0 +1,6 @@
+asyncio
+fastapi
+uvicorn
+phidata
+duckduckgo-search
+groq

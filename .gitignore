@@ -1,0 +1,47 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+
+# --- Security (CRITICAL) ---
+.env
+.env.local
+
+# --- Python & Virtual Environments ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.python-version
+
+# --- Databases (Local State) ---
+jobs.db
+*.db
+*.sqlite3
+
+# --- Generated Outputs (Don't push these) ---
+# 1. The Day 1 test files
+task_*.txt
+
+# 2. The Agent Research Reports
+# We ignore the files inside, but usually, you want to keep the folder structure.
+reports/
+*.md
+!README.md
+
+# --- OS Junk Files ---
+.DS_Store
+Thumbs.db
+
+# --- Optional: Scratchpad files ---
+# If test1.py and test2.py are just junk, uncomment below to ignore them
+# test1.py
+# test2.py
