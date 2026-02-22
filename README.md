@@ -66,7 +66,7 @@ RESEARCH_SENTINEL/
 
 * **Persistent Storage:** Automatically saves final generated reports to disk for later retrieval via the API.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * **Core Framework:** Python 3.10+, FastAPI, Uvicorn
 * **Package Manager:** `uv` (Fast Python package installer)
@@ -74,7 +74,7 @@ RESEARCH_SENTINEL/
 * **LLM Engine:** Llama 3.3 70B (via Groq Inference Engine)
 * **Tools:** DuckDuckGo Web Search, SQLite3
 
-# ⚡ Setup & Installation
+# Setup & Installation
 
 This project uses [uv](https://github.com/astral-sh/uv) for blazing-fast dependency management.
 
