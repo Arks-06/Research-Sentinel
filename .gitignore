@@ -43,5 +43,6 @@ Thumbs.db
 
 # --- Optional: Scratchpad files ---
 # If test1.py and test2.py are just junk, uncomment below to ignore them
-# test1.py
-# test2.py
+
+test1.py
+test2.py
